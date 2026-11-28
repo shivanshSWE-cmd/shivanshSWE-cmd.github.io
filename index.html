@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Shivansh Mishra | Systems & Full-Stack Engineer (@shivanshSWE-cmd)</title>
   <meta name="description" content="Official portfolio and engineering index of Shivansh Mishra (@shivanshSWE-cmd). Systems and full-stack software engineer specializing in Rust, Linux eBPF/XDP, post-quantum cryptography, Python, FastAPI, and Next.js.">
-  <meta name="keywords" content="Shivansh Mishra, shivanshSWE-cmd, Rust, Linux, eBPF, XDP, AF_XDP, Python, FastAPI, Next.js, Post-Quantum Cryptography, ML-KEM, Smart India Hackathon, SIH 2026, Systems Engineer">
+  <meta name="keywords" content="Shivansh Mishra, shivanshSWE-cmd, Rust, Linux, eBPF, XDP, AF_XDP, Python, FastAPI, Next.js, Post-Quantum Cryptography, ML-KEM, Smart India Hackathon, SIH 2026, Systems Engineer, Pune">
   <meta name="author" content="Shivansh Mishra">
   <meta name="robots" content="index, follow">
   <meta name="google-site-verification" content="googlecda39fb56bbdedb8">
@@ -23,6 +23,583 @@
   <meta name="twitter:url" content="https://shivanshSWE-cmd.github.io/">
   <meta name="twitter:title" content="Shivansh Mishra | Systems & Full-Stack Engineer">
   <meta name="twitter:description" content="Systems and full-stack engineer building kernel-native networking with Rust and eBPF/XDP, post-quantum cryptography, and high-performance cloud applications.">
+
+  <!-- Fonts: Departure Mono, IBM Plex Mono, and Space Grotesk / Söhne Mono fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    @font-face {
+      font-family: "Departure Mono";
+      src: url("https://cdn.jsdelivr.net/gh/rektdeckard/departure-mono@main/public/assets/DepartureMono-Regular.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      /* Palette: Night Blue, Moon White & Bioluminescence Blue */
+      --night-void: #030712;
+      --night-abyss: #050a18;
+      --night-card: #081126;
+      --night-card-hover: #0d1a3a;
+      --night-border: #142347;
+      --night-border-bright: #1e3a75;
+      
+      --moon-white: #ffffff;
+      --moon-glow: #f8fafc;
+      --moon-soft: #e2e8f0;
+      --moon-muted: #94a3b8;
+      --moon-dim: #64748b;
+
+      --bio-cyan: #00f0ff;
+      --bio-cyan-soft: rgba(0, 240, 255, 0.15);
+      --bio-cyan-glow: rgba(0, 240, 255, 0.55);
+      --bio-teal: #00ffcc;
+      --bio-blue: #0ea5e9;
+
+      /* Typography Mixed Pairing */
+      --font-pixel: "Departure Mono", monospace;
+      --font-mono: "IBM Plex Mono", "Söhne Mono", "JetBrains Mono", monospace;
+      --font-heading: "Space Grotesk", "Departure Mono", -apple-system, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--night-void);
+      background-image: 
+        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(0, 240, 255, 0.12), transparent 70%),
+        radial-gradient(circle at 100% 40%, rgba(14, 165, 233, 0.06), transparent 50%),
+        radial-gradient(circle at 0% 80%, rgba(0, 255, 204, 0.05), transparent 40%),
+        linear-gradient(to right, rgba(20, 35, 71, 0.18) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(20, 35, 71, 0.18) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+      color: var(--moon-soft);
+      font-family: var(--font-mono);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding: 0 1.25rem 5rem;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    /* Ambient Bioluminescent Overhead Light Beam */
+    .top-light-beam {
+      position: absolute;
+      top: 0;
+      left: 10%;
+      right: 10%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--bio-cyan), var(--bio-teal), transparent);
+      box-shadow: 0 0 20px var(--bio-cyan), 0 0 40px var(--bio-cyan);
+      filter: blur(0.5px);
+    }
+
+    /* Header */
+    header {
+      padding: 5rem 0 2.5rem;
+      position: relative;
+    }
+
+    /* Bioluminescent Telemetry Badge */
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: var(--font-pixel);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      color: var(--bio-cyan);
+      background: rgba(0, 240, 255, 0.08);
+      border: 1px solid rgba(0, 240, 255, 0.35);
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 0 15px rgba(0, 240, 255, 0.15), inset 0 0 8px rgba(0, 240, 255, 0.1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .status-badge::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(0, 240, 255, 0.4), transparent);
+      animation: sweep 3.5s ease-in-out infinite;
+    }
+
+    @keyframes sweep {
+      0% { left: -100%; }
+      50%, 100% { left: 200%; }
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      background: var(--bio-cyan);
+      border-radius: 50%;
+      box-shadow: 0 0 8px var(--bio-cyan), 0 0 16px var(--bio-cyan);
+      animation: pulse-glow 2s infinite ease-in-out;
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% { opacity: 1; transform: scale(1); box-shadow: 0 0 8px var(--bio-cyan), 0 0 18px var(--bio-cyan); }
+      50% { opacity: 0.5; transform: scale(0.85); box-shadow: 0 0 3px var(--bio-cyan); }
+    }
+
+    h1 {
+      font-family: var(--font-pixel);
+      font-size: 2.5rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      color: var(--moon-white);
+      text-shadow: 0 0 25px rgba(255, 255, 255, 0.45), 0 0 45px rgba(0, 240, 255, 0.2);
+      margin-bottom: 0.75rem;
+      line-height: 1.15;
+    }
+
+    .hero-role {
+      font-family: var(--font-mono);
+      font-size: 1.05rem;
+      color: var(--moon-muted);
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-role strong {
+      color: var(--bio-cyan);
+      font-weight: 600;
+      text-shadow: 0 0 10px rgba(0, 240, 255, 0.4);
+    }
+
+    /* Social Strip */
+    .social-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 1.75rem;
+    }
+
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      color: var(--moon-soft);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-family: var(--font-mono);
+      background: var(--night-card);
+      border: 1px solid var(--night-border);
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* The bioluminescent bottom/top strip that lights up on hover */
+    .social-pill::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--bio-cyan), transparent);
+      opacity: 0.3;
+      transition: all 0.3s ease;
+    }
+
+    .social-pill:hover {
+      background: var(--night-card-hover);
+      border-color: var(--bio-cyan);
+      color: var(--moon-white);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 20px rgba(0, 240, 255, 0.25);
+    }
+
+    .social-pill:hover::after {
+      opacity: 1;
+      height: 3px;
+      box-shadow: 0 0 12px var(--bio-cyan);
+    }
+
+    .social-pill svg {
+      color: var(--bio-cyan);
+      transition: transform 0.2s ease;
+    }
+
+    .social-pill:hover svg {
+      transform: scale(1.15);
+    }
+
+    /* Live Telemetry Terminal Strip */
+    .telemetry-strip {
+      background: rgba(5, 10, 24, 0.9);
+      border: 1px solid var(--night-border-bright);
+      border-left: 3px solid var(--bio-cyan);
+      border-radius: 6px;
+      padding: 0.9rem 1.25rem;
+      margin: 2.5rem 0 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      font-family: var(--font-pixel);
+      font-size: 0.78rem;
+      box-shadow: 0 0 25px rgba(0, 240, 255, 0.08), inset 0 0 15px rgba(0, 240, 255, 0.03);
+      position: relative;
+    }
+
+    .telemetry-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    .telemetry-label {
+      color: var(--moon-dim);
+      font-size: 0.7rem;
+      letter-spacing: 0.05em;
+    }
+
+    .telemetry-value {
+      color: var(--bio-teal);
+      font-weight: 500;
+      text-shadow: 0 0 8px rgba(0, 255, 204, 0.4);
+    }
+
+    /* Section Headers with Glowing Light Strips */
+    section {
+      padding: 3rem 0 1rem;
+      position: relative;
+    }
+
+    .section-title {
+      font-family: var(--font-pixel);
+      font-size: 1.35rem;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      color: var(--moon-white);
+      text-shadow: 0 0 14px rgba(255, 255, 255, 0.35);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .section-title::before {
+      content: "//";
+      color: var(--bio-cyan);
+      font-size: 1.1rem;
+      text-shadow: 0 0 10px var(--bio-cyan);
+    }
+
+    /* The Bioluminescent Strip Line */
+    .strip-divider {
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, var(--bio-cyan) 0%, rgba(0, 240, 255, 0.25) 30%, var(--night-border) 70%, transparent 100%);
+      box-shadow: 0 0 10px rgba(0, 240, 255, 0.45);
+      margin-bottom: 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .strip-divider::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 120px;
+      height: 1px;
+      background: #ffffff;
+      box-shadow: 0 0 12px #ffffff, 0 0 24px var(--bio-cyan);
+      animation: scan 4s ease-in-out infinite;
+    }
+
+    @keyframes scan {
+      0% { left: -120px; }
+      100% { left: 100%; }
+    }
+
+    .summary-text {
+      color: var(--moon-muted);
+      font-size: 0.98rem;
+      line-height: 1.8;
+      margin-bottom: 1.75rem;
+    }
+
+    .summary-text strong {
+      color: var(--moon-white);
+    }
+
+    /* Competencies Cards */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1.5rem;
+    }
+
+    .skill-card {
+      background: var(--night-card);
+      border: 1px solid var(--night-border);
+      padding: 1.35rem;
+      border-radius: 8px;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+
+    /* Card Top Light Strip */
+    .skill-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--bio-cyan), transparent);
+      opacity: 0.3;
+      transition: all 0.35s ease;
+    }
+
+    .skill-card:hover {
+      background: var(--night-card-hover);
+      border-color: rgba(0, 240, 255, 0.4);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(0, 240, 255, 0.15);
+    }
+
+    .skill-card:hover::before {
+      opacity: 1;
+      height: 3px;
+      box-shadow: 0 0 15px var(--bio-cyan);
+    }
+
+    .skill-card h3 {
+      font-family: var(--font-pixel);
+      font-size: 0.95rem;
+      font-weight: 400;
+      color: var(--bio-cyan);
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      letter-spacing: 0.04em;
+    }
+
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .tag {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      padding: 0.25rem 0.6rem;
+      background: rgba(3, 7, 18, 0.75);
+      border: 1px solid var(--night-border-bright);
+      border-radius: 4px;
+      color: var(--moon-soft);
+      transition: all 0.2s ease;
+    }
+
+    .tag:hover {
+      border-color: var(--bio-teal);
+      color: var(--bio-teal);
+      background: rgba(0, 255, 204, 0.08);
+      box-shadow: 0 0 8px rgba(0, 255, 204, 0.3);
+    }
+
+    /* Project Cards with Glowing Light Strips */
+    .projects-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .project-card {
+      background: var(--night-card);
+      border: 1px solid var(--night-border);
+      border-radius: 8px;
+      padding: 1.75rem;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Every card strip lights up */
+    .project-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--bio-cyan), var(--bio-teal), transparent);
+      opacity: 0.25;
+      transition: all 0.35s ease;
+    }
+
+    .project-card::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: linear-gradient(180deg, var(--bio-cyan), transparent);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .project-card:hover {
+      border-color: rgba(0, 240, 255, 0.55);
+      background: var(--night-card-hover);
+      box-shadow: 0 10px 35px rgba(0, 240, 255, 0.2), 0 0 1px rgba(0, 240, 255, 0.8);
+      transform: translateY(-3px);
+    }
+
+    .project-card:hover::before {
+      opacity: 1;
+      height: 3px;
+      box-shadow: 0 0 18px var(--bio-cyan), 0 0 35px var(--bio-cyan);
+    }
+
+    .project-card:hover::after {
+      opacity: 1;
+      box-shadow: 0 0 12px var(--bio-cyan);
+    }
+
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .project-title {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--moon-white);
+      letter-spacing: -0.01em;
+      transition: color 0.2s ease;
+    }
+
+    .project-card:hover .project-title {
+      color: var(--bio-cyan);
+      text-shadow: 0 0 14px rgba(0, 240, 255, 0.45);
+    }
+
+    .project-badge-link {
+      font-family: var(--font-pixel);
+      font-size: 0.78rem;
+      color: var(--moon-dim);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: color 0.2s ease;
+    }
+
+    .project-card:hover .project-badge-link {
+      color: var(--bio-teal);
+      text-shadow: 0 0 8px rgba(0, 255, 204, 0.4);
+    }
+
+    .project-desc {
+      color: var(--moon-muted);
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin-bottom: 1.2rem;
+    }
+
+    .project-card .tag-cloud {
+      margin-top: 0.5rem;
+    }
+
+    .project-card:hover .tag {
+      border-color: rgba(0, 240, 255, 0.3);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 5rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid var(--night-border);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      text-align: center;
+      color: var(--moon-dim);
+      font-size: 0.85rem;
+    }
+
+    /* Glowing light strip atop footer */
+    footer::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 20%;
+      right: 20%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--bio-cyan), transparent);
+      box-shadow: 0 0 15px var(--bio-cyan);
+    }
+
+    footer a {
+      color: var(--moon-soft);
+      text-decoration: none;
+      transition: all 0.2s ease;
+      font-family: var(--font-mono);
+    }
+
+    footer a:hover {
+      color: var(--bio-cyan);
+      text-shadow: 0 0 10px var(--bio-cyan);
+    }
+
+    .footer-meta {
+      font-family: var(--font-pixel);
+      font-size: 0.75rem;
+      letter-spacing: 0.05em;
+      color: var(--moon-dim);
+    }
+
+    @media (max-width: 680px) {
+      h1 { font-size: 1.85rem; }
+      .project-header { flex-direction: column; align-items: flex-start; gap: 0.35rem; }
+      .telemetry-strip { grid-template-columns: 1fr 1fr; }
+      .social-strip { gap: 0.5rem; }
+      .social-pill { width: 100%; justify-content: center; }
+    }
+  </style>
 
   <!-- JSON-LD Structured Data for Google Search Engine Optimization -->
   <script type="application/ld+json">
@@ -64,314 +641,75 @@
     "description": "Systems and full-stack engineer specializing in Rust, Linux kernel networking (eBPF/XDP), post-quantum cryptography, Python, FastAPI, and Next.js."
   }
   </script>
-
-  <style>
-    :root {
-      --bg: #000000;
-      --card-bg: #0a0c10;
-      --card-hover: #12161f;
-      --border: #1e2430;
-      --border-hover: #334155;
-      --text-main: #f1f5f9;
-      --text-muted: #94a3b8;
-      --text-dim: #64748b;
-      --accent: #38bdf8;
-      --accent-glow: rgba(56, 189, 248, 0.15);
-      --tag-bg: #111827;
-      --tag-border: #1f2937;
-      --tag-text: #93c5fd;
-      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      background-color: var(--bg);
-      color: var(--text-main);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      padding: 0 1.25rem 4rem;
-    }
-
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-    }
-
-    /* Header */
-    header {
-      padding: 4.5rem 0 2.5rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-family: var(--mono);
-      font-size: 0.8rem;
-      color: #34d399;
-      background: rgba(52, 211, 153, 0.1);
-      border: 1px solid rgba(52, 211, 153, 0.25);
-      padding: 0.25rem 0.75rem;
-      border-radius: 9999px;
-      margin-bottom: 1.25rem;
-    }
-
-    .badge-dot {
-      width: 6px;
-      height: 6px;
-      background: #34d399;
-      border-radius: 50%;
-      box-shadow: 0 0 8px #34d399;
-    }
-
-    h1 {
-      font-size: 2.25rem;
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      color: #ffffff;
-      margin-bottom: 0.5rem;
-    }
-
-    .subtitle {
-      font-size: 1.125rem;
-      color: var(--text-muted);
-      margin-bottom: 1.5rem;
-    }
-
-    .social-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-
-    .social-links a {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      color: var(--text-main);
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-family: var(--mono);
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      padding: 0.45rem 0.9rem;
-      border-radius: 6px;
-      transition: all 0.2s ease;
-    }
-
-    .social-links a:hover {
-      border-color: var(--accent);
-      background: var(--card-hover);
-      color: var(--accent);
-      transform: translateY(-1px);
-    }
-
-    /* Sections */
-    section {
-      padding: 3rem 0 1rem;
-    }
-
-    h2 {
-      font-size: 1.35rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      color: #ffffff;
-      margin-bottom: 1.5rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    h2::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: var(--border);
-      margin-left: 0.75rem;
-    }
-
-    .summary-text {
-      color: var(--text-muted);
-      font-size: 1.05rem;
-      line-height: 1.75;
-      margin-bottom: 1.5rem;
-    }
-
-    /* Skills Grid */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1rem;
-      margin-top: 1.25rem;
-    }
-
-    .skill-box {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      padding: 1.25rem;
-      border-radius: 8px;
-    }
-
-    .skill-box h3 {
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: var(--accent);
-      margin-bottom: 0.75rem;
-      font-family: var(--mono);
-    }
-
-    .tag-cloud {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-    }
-
-    .tag {
-      font-family: var(--mono);
-      font-size: 0.75rem;
-      padding: 0.2rem 0.55rem;
-      background: var(--tag-bg);
-      border: 1px solid var(--tag-border);
-      border-radius: 4px;
-      color: var(--tag-text);
-    }
-
-    /* Project Cards */
-    .projects-list {
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-    }
-
-    .project-card {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 1.5rem;
-      transition: all 0.25s ease;
-      text-decoration: none;
-      color: inherit;
-      display: block;
-    }
-
-    .project-card:hover {
-      border-color: var(--accent);
-      background: var(--card-hover);
-      box-shadow: 0 4px 20px var(--accent-glow);
-      transform: translateY(-2px);
-    }
-
-    .project-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 1rem;
-      margin-bottom: 0.5rem;
-    }
-
-    .project-title {
-      font-size: 1.15rem;
-      font-weight: 600;
-      color: #ffffff;
-    }
-
-    .project-card:hover .project-title {
-      color: var(--accent);
-    }
-
-    .project-link-badge {
-      font-family: var(--mono);
-      font-size: 0.75rem;
-      color: var(--text-dim);
-      display: inline-flex;
-      align-items: center;
-      gap: 0.25rem;
-    }
-
-    .project-desc {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-      line-height: 1.6;
-      margin-bottom: 1rem;
-    }
-
-    /* Footer */
-    footer {
-      margin-top: 4rem;
-      padding-top: 2rem;
-      border-top: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-      text-align: center;
-      color: var(--text-dim);
-      font-size: 0.85rem;
-      font-family: var(--mono);
-    }
-
-    footer a {
-      color: var(--text-muted);
-      text-decoration: underline;
-    }
-
-    footer a:hover {
-      color: var(--accent);
-    }
-
-    @media (max-width: 640px) {
-      h1 { font-size: 1.75rem; }
-      .project-header { flex-direction: column; align-items: flex-start; }
-    }
-  </style>
 </head>
 <body>
+  <div class="top-light-beam"></div>
+
   <div class="container">
     <header>
-      <div class="badge">
-        <span class="badge-dot"></span>
-        <span>SIH 2026 Winner &middot; Systems & Full-Stack</span>
+      <div class="status-badge">
+        <span class="pulse-dot"></span>
+        <span>SYS_STATUS: ONLINE // SIH 2026 WINNER // PUNE, IN</span>
       </div>
-      <h1>Shivansh Mishra</h1>
-      <p class="subtitle">Systems & Full-Stack Engineer | Rust, Linux eBPF/XDP, Python, FastAPI, Next.js</p>
-      
-      <div class="social-links">
-        <a href="https://github.com/shivanshSWE-cmd" target="_blank" rel="noopener noreferrer">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-          github.com/shivanshSWE-cmd
+
+      <h1>SHIVANSH MISHRA</h1>
+      <p class="hero-role">
+        Systems & Full-Stack Engineer &middot; <strong>Rust</strong> &middot; <strong>Linux eBPF/XDP</strong> &middot; <strong>Post-Quantum Crypto</strong> &middot; <strong>FastAPI</strong> &middot; <strong>Next.js</strong>
+      </p>
+
+      <div class="social-strip">
+        <a class="social-pill" href="https://github.com/shivanshSWE-cmd" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          <span>github.com/shivanshSWE-cmd</span>
         </a>
-        <a href="https://www.linkedin.com/in/shivansh-mishra-5220063a5" target="_blank" rel="noopener noreferrer">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-          LinkedIn Profile
+        <a class="social-pill" href="https://www.linkedin.com/in/shivansh-mishra-5220063a5" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          <span>LinkedIn</span>
         </a>
-        <a href="https://instagram.com/Shiva._SWE" target="_blank" rel="noopener noreferrer">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-          @Shiva._SWE
+        <a class="social-pill" href="https://instagram.com/Shiva._SWE" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          <span>@Shiva._SWE</span>
         </a>
-        <a href="mailto:shivanshmishra222006+github@gmail.com">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-          Contact Shivansh
+        <a class="social-pill" href="mailto:shivanshmishra222006+github@gmail.com">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <span>Email</span>
         </a>
+      </div>
+
+      <!-- Real-Time Telemetry Bar -->
+      <div class="telemetry-strip">
+        <div class="telemetry-item">
+          <span class="telemetry-label">NETWORK PROTOCOL</span>
+          <span class="telemetry-value">eBPF / AF_XDP Zero-Copy</span>
+        </div>
+        <div class="telemetry-item">
+          <span class="telemetry-label">CRYPTOGRAPHY</span>
+          <span class="telemetry-value">ML-KEM-1024 + X25519</span>
+        </div>
+        <div class="telemetry-item">
+          <span class="telemetry-label">NODE LOCATION</span>
+          <span class="telemetry-value">Pune, MH, IN (18.52° N)</span>
+        </div>
+        <div class="telemetry-item">
+          <span class="telemetry-label">ACADEMIC &amp; HONORS</span>
+          <span class="telemetry-value">SIH 2026 Winner &middot; AKTU</span>
+        </div>
       </div>
     </header>
 
     <main>
       <!-- Technical Summary -->
       <section>
-        <h2>Technical Summary</h2>
+        <h2 class="section-title">ENGINEERING COMPETENCIES</h2>
+        <div class="strip-divider"></div>
+
         <p class="summary-text">
           I am a systems and full-stack software engineer specializing in low-level Linux systems programming, kernel networking, post-quantum cryptography, and cloud-native application architectures. Experienced in building high-throughput network applications with <strong>Rust</strong>, <strong>Linux eBPF/XDP</strong>, and <strong>AF_XDP</strong>, alongside scalable distributed web services using <strong>Python (FastAPI)</strong>, <strong>Next.js</strong>, <strong>TypeScript</strong>, and <strong>Docker</strong>.
         </p>
 
         <div class="skills-grid">
-          <div class="skill-box">
-            <h3>Systems & Kernel</h3>
+          <div class="skill-card">
+            <h3>SYSTEMS &amp; KERNEL</h3>
             <div class="tag-cloud">
               <span class="tag">Rust</span>
               <span class="tag">Linux eBPF</span>
@@ -382,19 +720,19 @@
               <span class="tag">Socket APIs</span>
             </div>
           </div>
-          <div class="skill-box">
-            <h3>Cryptography & Security</h3>
+          <div class="skill-card">
+            <h3>POST-QUANTUM &amp; SAST</h3>
             <div class="tag-cloud">
               <span class="tag">ML-KEM-1024</span>
               <span class="tag">X25519</span>
               <span class="tag">ChaCha20-Poly1305</span>
-              <span class="tag">APK Analysis</span>
-              <span class="tag">OSINT</span>
+              <span class="tag">Static APK Analysis</span>
+              <span class="tag">OSINT Recon</span>
               <span class="tag">Deepfake Defense</span>
             </div>
           </div>
-          <div class="skill-box">
-            <h3>Full-Stack & Cloud</h3>
+          <div class="skill-card">
+            <h3>DISTRIBUTED &amp; CLOUD</h3>
             <div class="tag-cloud">
               <span class="tag">Python</span>
               <span class="tag">FastAPI</span>
@@ -410,14 +748,16 @@
 
       <!-- Flagship Projects -->
       <section>
-        <h2>Flagship Projects</h2>
+        <h2 class="section-title">FLAGSHIP REPOSITORIES</h2>
+        <div class="strip-divider"></div>
+
         <div class="projects-list">
 
           <!-- K-TorNet -->
           <a class="project-card" href="https://github.com/shivanshSWE-cmd/k-tornet" target="_blank" rel="noopener noreferrer">
             <div class="project-header">
               <span class="project-title">K-TorNet &mdash; Kernel-Steered Onion Router &amp; VPN</span>
-              <span class="project-link-badge">github.com/shivanshSWE-cmd/k-tornet &rarr;</span>
+              <span class="project-badge-link">github.com/shivanshSWE-cmd/k-tornet &rarr;</span>
             </div>
             <p class="project-desc">
               High-performance, line-rate onion routing implementation in Rust shifting packet steering directly into the Linux kernel via eBPF/XDP and AF_XDP zero-copy UMEM rings. Incorporates hybrid post-quantum cryptography combining X25519 and ML-KEM-1024 (Kyber) with multi-layer ChaCha20-Poly1305 authenticated encryption, eliminating TCP head-of-line blocking.
@@ -436,7 +776,7 @@
           <a class="project-card" href="https://github.com/shivanshSWE-cmd/VidNote-AI" target="_blank" rel="noopener noreferrer">
             <div class="project-header">
               <span class="project-title">VidNote AI &mdash; YouTube Frame Extractor &amp; PDF Compiler</span>
-              <span class="project-link-badge">github.com/shivanshSWE-cmd/VidNote-AI &rarr;</span>
+              <span class="project-badge-link">github.com/shivanshSWE-cmd/VidNote-AI &rarr;</span>
             </div>
             <p class="project-desc">
               High-performance web application that streams YouTube video manifests via yt-dlp into async hardware-accelerated FFmpeg pipelines without saving full videos to disk. Extracts visual slide frames and compiles structured, timestamped PDF study notes directly in browser memory with zero server RAM bloat.
@@ -455,7 +795,7 @@
           <a class="project-card" href="https://github.com/shivanshSWE-cmd/y2038-bug-solution-guide" target="_blank" rel="noopener noreferrer">
             <div class="project-header">
               <span class="project-title">Y2038 Bug Solution Guide &mdash; Integer Overflow Mitigation</span>
-              <span class="project-link-badge">github.com/shivanshSWE-cmd/y2038-bug-solution-guide &rarr;</span>
+              <span class="project-badge-link">github.com/shivanshSWE-cmd/y2038-bug-solution-guide &rarr;</span>
             </div>
             <p class="project-desc">
               Production engineering framework and reference codebase resolving the Unix Year 2038 epoch timestamp overflow (time_t signed 32-bit integer wraparound). Delivers safe 64-bit C/C++ time handling wrappers, multi-engine SQL schema migrations, and ISO-8601 serialization standards.
@@ -474,7 +814,7 @@
           <a class="project-card" href="https://github.com/shivanshSWE-cmd/apk-analyzer" target="_blank" rel="noopener noreferrer">
             <div class="project-header">
               <span class="project-title">APK Analyzer &mdash; Static Android Malware Security Engine</span>
-              <span class="project-link-badge">github.com/shivanshSWE-cmd/apk-analyzer &rarr;</span>
+              <span class="project-badge-link">github.com/shivanshSWE-cmd/apk-analyzer &rarr;</span>
             </div>
             <p class="project-desc">
               Static application security testing (SAST) web suite inspecting Android APK packages without dynamic execution. Parses AndroidManifest.xml, audits dangerous permission pairs, tracks sensitive API calls, identifies intent-filter hijacking risks, and inspects cryptographic certificate signatures.
@@ -492,7 +832,7 @@
           <a class="project-card" href="https://github.com/shivanshSWE-cmd/sentinel-shield-ai" target="_blank" rel="noopener noreferrer">
             <div class="project-header">
               <span class="project-title">SentinelShield AI &mdash; Real-Time Voice Deepfake Defense</span>
-              <span class="project-link-badge">github.com/shivanshSWE-cmd/sentinel-shield-ai &rarr;</span>
+              <span class="project-badge-link">github.com/shivanshSWE-cmd/sentinel-shield-ai &rarr;</span>
             </div>
             <p class="project-desc">
               Smart India Hackathon (SIH 2026 Winner &mdash; Team Neural Defenders). Real-time sub-second acoustic forensic pipeline utilizing Mel Filterbanks, MFCCs, and pitch micro-jitter biometrics trained on 23,500 audio samples to detect synthetic voice clones and prevent digital arrest extortion.
@@ -511,12 +851,14 @@
 
       <!-- Additional Open Source Work -->
       <section>
-        <h2>Additional Open Source Work</h2>
+        <h2 class="section-title">FEATURED ECOSYSTEM TOOLS</h2>
+        <div class="strip-divider"></div>
+
         <div class="projects-list">
           <a class="project-card" href="https://github.com/shivanshSWE-cmd/Bluchart" target="_blank" rel="noopener noreferrer">
             <div class="project-header">
               <span class="project-title">Bluchart &mdash; Internet-Free Bluetooth P2P Encrypted Chat</span>
-              <span class="project-link-badge">github.com/shivanshSWE-cmd/Bluchart &rarr;</span>
+              <span class="project-badge-link">github.com/shivanshSWE-cmd/Bluchart &rarr;</span>
             </div>
             <p class="project-desc">Decentralized off-grid peer-to-peer messaging application using Bluetooth Low Energy ad-hoc mesh networking built with React Native and TypeScript.</p>
           </a>
@@ -524,7 +866,7 @@
           <a class="project-card" href="https://github.com/shivanshSWE-cmd/earth-osint-dashboard" target="_blank" rel="noopener noreferrer">
             <div class="project-header">
               <span class="project-title">Earth OSINT Dashboard &mdash; 3D Geospatial Threat Intelligence</span>
-              <span class="project-link-badge">github.com/shivanshSWE-cmd/earth-osint-dashboard &rarr;</span>
+              <span class="project-badge-link">github.com/shivanshSWE-cmd/earth-osint-dashboard &rarr;</span>
             </div>
             <p class="project-desc">Interactive 3D WebGL globe visualizing real-time orbital satellite trajectories via SGP4 propagation and global situational threat incident telemetry.</p>
           </a>
@@ -532,19 +874,28 @@
           <a class="project-card" href="https://github.com/shivanshSWE-cmd/Kruti-Type" target="_blank" rel="noopener noreferrer">
             <div class="project-header">
               <span class="project-title">Kruti-Type &mdash; AMOLED Hindi Typing Test Engine</span>
-              <span class="project-link-badge">github.com/shivanshSWE-cmd/Kruti-Type &rarr;</span>
+              <span class="project-badge-link">github.com/shivanshSWE-cmd/Kruti-Type &rarr;</span>
             </div>
             <p class="project-desc">High-performance zero-dependency typing speed test with authentic Remington QWERTY mapping and Web Audio API synthesized mechanical keyboard acoustics.</p>
+          </a>
+
+          <a class="project-card" href="https://github.com/shivanshSWE-cmd/certi-flow" target="_blank" rel="noopener noreferrer">
+            <div class="project-header">
+              <span class="project-title">CertiFlow &mdash; Bulk Certificate &amp; Verification Dispatch</span>
+              <span class="project-badge-link">github.com/shivanshSWE-cmd/certi-flow &rarr;</span>
+            </div>
+            <p class="project-desc">Automated bulk credential generation engine with customizable templates and rate-limited SMTP dispatch pipeline.</p>
           </a>
         </div>
       </section>
     </main>
 
     <footer>
-      <p>&copy; 2026 Shivansh Mishra (@shivanshSWE-cmd) &middot; Pune, Maharashtra, India. Built for ultra-fast indexing and web standards.</p>
-      <p>
-        <a href="https://github.com/shivanshSWE-cmd">GitHub Profile</a> &middot;
+      <p>&copy; 2026 Shivansh Mishra (@shivanshSWE-cmd) &middot; Pune, Maharashtra, India.</p>
+      <p class="footer-meta">
+        <a href="https://github.com/shivanshSWE-cmd">GitHub</a> &middot;
         <a href="https://instagram.com/Shiva._SWE">Instagram</a> &middot;
+        <a href="https://www.linkedin.com/in/shivansh-mishra-5220063a5">LinkedIn</a> &middot;
         <a href="https://shivanshSWE-cmd.github.io/sitemap.xml">XML Sitemap</a> &middot;
         <a href="https://shivanshSWE-cmd.github.io/robots.txt">Robots.txt</a>
       </p>

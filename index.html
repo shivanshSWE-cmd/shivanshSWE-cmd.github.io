@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivansh Mishra | Systems & Full-Stack Engineer (@shivanshSWE-cmd)</title>
+  <meta name="description" content="Official portfolio and engineering index of Shivansh Mishra (@shivanshSWE-cmd). Systems and full-stack software engineer specializing in Rust, Linux eBPF/XDP, post-quantum cryptography, Python, FastAPI, and Next.js.">
+  <meta name="keywords" content="Shivansh Mishra, shivanshSWE-cmd, Rust, Linux, eBPF, XDP, AF_XDP, Python, FastAPI, Next.js, Post-Quantum Cryptography, ML-KEM, Smart India Hackathon, SIH 2026, Systems Engineer">
+  <meta name="author" content="Shivansh Mishra">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shivanshSWE-cmd.github.io/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://shivanshSWE-cmd.github.io/">
+  <meta property="og:title" content="Shivansh Mishra | Systems & Full-Stack Engineer">
+  <meta property="og:description" content="Systems and full-stack engineer building kernel-native networking with Rust and eBPF/XDP, post-quantum cryptography, and high-performance cloud applications.">
+  <meta property="og:site_name" content="Shivansh Mishra Portfolio">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:url" content="https://shivanshSWE-cmd.github.io/">
+  <meta name="twitter:title" content="Shivansh Mishra | Systems & Full-Stack Engineer">
+  <meta name="twitter:description" content="Systems and full-stack engineer building kernel-native networking with Rust and eBPF/XDP, post-quantum cryptography, and high-performance cloud applications.">
+
+  <!-- JSON-LD Structured Data for Google Search Engine Optimization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shivansh Mishra",
+    "alternateName": "shivanshSWE-cmd",
+    "url": "https://shivanshSWE-cmd.github.io/",
+    "sameAs": [
+      "https://github.com/shivanshSWE-cmd",
+      "https://www.linkedin.com/in/shivansh-mishra-5220063a5"
+    ],
+    "jobTitle": "Systems & Full-Stack Engineer",
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Prayagraj",
+      "addressRegion": "Uttar Pradesh",
+      "addressCountry": "India"
+    },
+    "knowsAbout": [
+      "Rust",
+      "Linux Kernel",
+      "eBPF",
+      "XDP",
+      "AF_XDP",
+      "Post-Quantum Cryptography",
+      "Python",
+      "FastAPI",
+      "Next.js",
+      "Docker",
+      "Android Security"
+    ],
+    "description": "Systems and full-stack engineer specializing in Rust, Linux kernel networking (eBPF/XDP), post-quantum cryptography, Python, FastAPI, and Next.js."
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #000000;
+      --card-bg: #0a0c10;
+      --card-hover: #12161f;
+      --border: #1e2430;
+      --border-hover: #334155;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --accent: #38bdf8;
+      --accent-glow: rgba(56, 189, 248, 0.15);
+      --tag-bg: #111827;
+      --tag-border: #1f2937;
+      --tag-text: #93c5fd;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      padding: 0 1.25rem 4rem;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      padding: 4.5rem 0 2.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      color: #34d399;
+      background: rgba(52, 211, 153, 0.1);
+      border: 1px solid rgba(52, 211, 153, 0.25);
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      margin-bottom: 1.25rem;
+    }
+
+    .badge-dot {
+      width: 6px;
+      height: 6px;
+      background: #34d399;
+      border-radius: 50%;
+      box-shadow: 0 0 8px #34d399;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #ffffff;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      font-size: 1.125rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .social-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-family: var(--mono);
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .social-links a:hover {
+      border-color: var(--accent);
+      background: var(--card-hover);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    /* Sections */
+    section {
+      padding: 3rem 0 1rem;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    h2::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+      margin-left: 0.75rem;
+    }
+
+    .summary-text {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      line-height: 1.75;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+
+    .skill-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 1.25rem;
+      border-radius: 8px;
+    }
+
+    .skill-box h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+      font-family: var(--mono);
+    }
+
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .tag {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      padding: 0.2rem 0.55rem;
+      background: var(--tag-bg);
+      border: 1px solid var(--tag-border);
+      border-radius: 4px;
+      color: var(--tag-text);
+    }
+
+    /* Project Cards */
+    .projects-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .project-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+      transition: all 0.25s ease;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    .project-card:hover {
+      border-color: var(--accent);
+      background: var(--card-hover);
+      box-shadow: 0 4px 20px var(--accent-glow);
+      transform: translateY(-2px);
+    }
+
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .project-title {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .project-card:hover .project-title {
+      color: var(--accent);
+    }
+
+    .project-link-badge {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--text-dim);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .project-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      text-align: center;
+      color: var(--text-dim);
+      font-size: 0.85rem;
+      font-family: var(--mono);
+    }
+
+    footer a {
+      color: var(--text-muted);
+      text-decoration: underline;
+    }
+
+    footer a:hover {
+      color: var(--accent);
+    }
+
+    @media (max-width: 640px) {
+      h1 { font-size: 1.75rem; }
+      .project-header { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">
+        <span class="badge-dot"></span>
+        <span>SIH 2026 Winner &middot; Systems & Full-Stack</span>
+      </div>
+      <h1>Shivansh Mishra</h1>
+      <p class="subtitle">Systems & Full-Stack Engineer | Rust, Linux eBPF/XDP, Python, FastAPI, Next.js</p>
+      
+      <div class="social-links">
+        <a href="https://github.com/shivanshSWE-cmd" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          github.com/shivanshSWE-cmd
+        </a>
+        <a href="https://www.linkedin.com/in/shivansh-mishra-5220063a5" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          LinkedIn Profile
+        </a>
+        <a href="mailto:shivanshmishra222006+github@gmail.com">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          Contact Shivansh
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Technical Summary -->
+      <section>
+        <h2>Technical Summary</h2>
+        <p class="summary-text">
+          I am a systems and full-stack software engineer specializing in low-level Linux systems programming, kernel networking, post-quantum cryptography, and cloud-native application architectures. Experienced in building high-throughput network applications with <strong>Rust</strong>, <strong>Linux eBPF/XDP</strong>, and <strong>AF_XDP</strong>, alongside scalable distributed web services using <strong>Python (FastAPI)</strong>, <strong>Next.js</strong>, <strong>TypeScript</strong>, and <strong>Docker</strong>.
+        </p>
+
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h3>Systems & Kernel</h3>
+            <div class="tag-cloud">
+              <span class="tag">Rust</span>
+              <span class="tag">Linux eBPF</span>
+              <span class="tag">XDP</span>
+              <span class="tag">AF_XDP</span>
+              <span class="tag">UMEM Zero-Copy</span>
+              <span class="tag">C / C++</span>
+              <span class="tag">Socket APIs</span>
+            </div>
+          </div>
+          <div class="skill-box">
+            <h3>Cryptography & Security</h3>
+            <div class="tag-cloud">
+              <span class="tag">ML-KEM-1024</span>
+              <span class="tag">X25519</span>
+              <span class="tag">ChaCha20-Poly1305</span>
+              <span class="tag">APK Analysis</span>
+              <span class="tag">OSINT</span>
+              <span class="tag">Deepfake Defense</span>
+            </div>
+          </div>
+          <div class="skill-box">
+            <h3>Full-Stack & Cloud</h3>
+            <div class="tag-cloud">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Next.js 14/15</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Docker</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">FFmpeg Async</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flagship Projects -->
+      <section>
+        <h2>Flagship Projects</h2>
+        <div class="projects-list">
+
+          <!-- K-TorNet -->
+          <a class="project-card" href="https://github.com/shivanshSWE-cmd/k-tornet" target="_blank" rel="noopener noreferrer">
+            <div class="project-header">
+              <span class="project-title">K-TorNet &mdash; Kernel-Steered Onion Router &amp; VPN</span>
+              <span class="project-link-badge">github.com/shivanshSWE-cmd/k-tornet &rarr;</span>
+            </div>
+            <p class="project-desc">
+              High-performance, line-rate onion routing implementation in Rust shifting packet steering directly into the Linux kernel via eBPF/XDP and AF_XDP zero-copy UMEM rings. Incorporates hybrid post-quantum cryptography combining X25519 and ML-KEM-1024 (Kyber) with multi-layer ChaCha20-Poly1305 authenticated encryption, eliminating TCP head-of-line blocking.
+            </p>
+            <div class="tag-cloud">
+              <span class="tag">Rust</span>
+              <span class="tag">eBPF</span>
+              <span class="tag">XDP</span>
+              <span class="tag">AF_XDP</span>
+              <span class="tag">ML-KEM-1024</span>
+              <span class="tag">Post-Quantum Cryptography</span>
+            </div>
+          </a>
+
+          <!-- VidNote AI -->
+          <a class="project-card" href="https://github.com/shivanshSWE-cmd/VidNote-AI" target="_blank" rel="noopener noreferrer">
+            <div class="project-header">
+              <span class="project-title">VidNote AI &mdash; YouTube Frame Extractor &amp; PDF Compiler</span>
+              <span class="project-link-badge">github.com/shivanshSWE-cmd/VidNote-AI &rarr;</span>
+            </div>
+            <p class="project-desc">
+              High-performance web application that streams YouTube video manifests via yt-dlp into async hardware-accelerated FFmpeg pipelines without saving full videos to disk. Extracts visual slide frames and compiles structured, timestamped PDF study notes directly in browser memory with zero server RAM bloat.
+            </p>
+            <div class="tag-cloud">
+              <span class="tag">FastAPI</span>
+              <span class="tag">Next.js 14</span>
+              <span class="tag">Python</span>
+              <span class="tag">yt-dlp</span>
+              <span class="tag">FFmpeg</span>
+              <span class="tag">Docker</span>
+            </div>
+          </a>
+
+          <!-- Y2038 Solution Guide -->
+          <a class="project-card" href="https://github.com/shivanshSWE-cmd/y2038-bug-solution-guide" target="_blank" rel="noopener noreferrer">
+            <div class="project-header">
+              <span class="project-title">Y2038 Bug Solution Guide &mdash; Integer Overflow Mitigation</span>
+              <span class="project-link-badge">github.com/shivanshSWE-cmd/y2038-bug-solution-guide &rarr;</span>
+            </div>
+            <p class="project-desc">
+              Production engineering framework and reference codebase resolving the Unix Year 2038 epoch timestamp overflow (time_t signed 32-bit integer wraparound). Delivers safe 64-bit C/C++ time handling wrappers, multi-engine SQL schema migrations, and ISO-8601 serialization standards.
+            </p>
+            <div class="tag-cloud">
+              <span class="tag">C</span>
+              <span class="tag">C++</span>
+              <span class="tag">Systems Engineering</span>
+              <span class="tag">SQL Migrations</span>
+              <span class="tag">POSIX</span>
+              <span class="tag">Y2K38</span>
+            </div>
+          </a>
+
+          <!-- APK Analyzer -->
+          <a class="project-card" href="https://github.com/shivanshSWE-cmd/apk-analyzer" target="_blank" rel="noopener noreferrer">
+            <div class="project-header">
+              <span class="project-title">APK Analyzer &mdash; Static Android Malware Security Engine</span>
+              <span class="project-link-badge">github.com/shivanshSWE-cmd/apk-analyzer &rarr;</span>
+            </div>
+            <p class="project-desc">
+              Static application security testing (SAST) web suite inspecting Android APK packages without dynamic execution. Parses AndroidManifest.xml, audits dangerous permission pairs, tracks sensitive API calls, identifies intent-filter hijacking risks, and inspects cryptographic certificate signatures.
+            </p>
+            <div class="tag-cloud">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Static Analysis</span>
+              <span class="tag">Reverse Engineering</span>
+              <span class="tag">Android Security</span>
+            </div>
+          </a>
+
+          <!-- SentinelShield AI -->
+          <a class="project-card" href="https://github.com/shivanshSWE-cmd/sentinel-shield-ai" target="_blank" rel="noopener noreferrer">
+            <div class="project-header">
+              <span class="project-title">SentinelShield AI &mdash; Real-Time Voice Deepfake Defense</span>
+              <span class="project-link-badge">github.com/shivanshSWE-cmd/sentinel-shield-ai &rarr;</span>
+            </div>
+            <p class="project-desc">
+              Smart India Hackathon (SIH 2026 Winner &mdash; Team Neural Defenders). Real-time sub-second acoustic forensic pipeline utilizing Mel Filterbanks, MFCCs, and pitch micro-jitter biometrics trained on 23,500 audio samples to detect synthetic voice clones and prevent digital arrest extortion.
+            </p>
+            <div class="tag-cloud">
+              <span class="tag">SIH 2026</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Deepfake Defense</span>
+              <span class="tag">Audio Forensics</span>
+            </div>
+          </a>
+
+        </div>
+      </section>
+
+      <!-- Additional Open Source Work -->
+      <section>
+        <h2>Additional Open Source Work</h2>
+        <div class="projects-list">
+          <a class="project-card" href="https://github.com/shivanshSWE-cmd/Bluchart" target="_blank" rel="noopener noreferrer">
+            <div class="project-header">
+              <span class="project-title">Bluchart &mdash; Internet-Free Bluetooth P2P Encrypted Chat</span>
+              <span class="project-link-badge">github.com/shivanshSWE-cmd/Bluchart &rarr;</span>
+            </div>
+            <p class="project-desc">Decentralized off-grid peer-to-peer messaging application using Bluetooth Low Energy ad-hoc mesh networking built with React Native and TypeScript.</p>
+          </a>
+
+          <a class="project-card" href="https://github.com/shivanshSWE-cmd/earth-osint-dashboard" target="_blank" rel="noopener noreferrer">
+            <div class="project-header">
+              <span class="project-title">Earth OSINT Dashboard &mdash; 3D Geospatial Threat Intelligence</span>
+              <span class="project-link-badge">github.com/shivanshSWE-cmd/earth-osint-dashboard &rarr;</span>
+            </div>
+            <p class="project-desc">Interactive 3D WebGL globe visualizing real-time orbital satellite trajectories via SGP4 propagation and global situational threat incident telemetry.</p>
+          </a>
+
+          <a class="project-card" href="https://github.com/shivanshSWE-cmd/Kruti-Type" target="_blank" rel="noopener noreferrer">
+            <div class="project-header">
+              <span class="project-title">Kruti-Type &mdash; AMOLED Hindi Typing Test Engine</span>
+              <span class="project-link-badge">github.com/shivanshSWE-cmd/Kruti-Type &rarr;</span>
+            </div>
+            <p class="project-desc">High-performance zero-dependency typing speed test with authentic Remington QWERTY mapping and Web Audio API synthesized mechanical keyboard acoustics.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Shivansh Mishra (@shivanshSWE-cmd). Built for ultra-fast indexing and web standards.</p>
+      <p>
+        <a href="https://github.com/shivanshSWE-cmd">GitHub Profile</a> &middot;
+        <a href="https://shivanshSWE-cmd.github.io/sitemap.xml">XML Sitemap</a> &middot;
+        <a href="https://shivanshSWE-cmd.github.io/robots.txt">Robots.txt</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
